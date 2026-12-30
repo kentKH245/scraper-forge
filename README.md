@@ -1,45 +1,39 @@
 <div align="center">
-
-# scraper-forge
-
-### Compile any public website into a zero-token, self-healing Python scraper in one command.
-
-**Zero `pip install`. Zero Playwright. Zero LLM tokens per scheduled run.**<br />
-Pure Python 3 standard library reverse-engineering, built-in stdlib CDP headless browser control, closed-loop schema repair, and four production output sinks.
-
-<p>
-  <a href="#why-scraper-forge"><img src="https://img.shields.io/badge/Python_3-Stdlib_Only-10B981?style=for-the-badge&logo=python&logoColor=white" alt="Python 3 Stdlib Only" /></a>
-  <a href="#why-scraper-forge"><img src="https://img.shields.io/badge/Dependencies-0-0F172A?style=for-the-badge" alt="Zero Dependencies" /></a>
-  <a href="#zero-pip-stdlib-cdp-headless-browser"><img src="https://img.shields.io/badge/Headless_Browser-Stdlib_CDP-38BDF8?style=for-the-badge" alt="Stdlib CDP Headless Browser" /></a>
-  <a href="#cli-reference"><img src="https://img.shields.io/badge/CLI-18_Subcommands-F59E0B?style=for-the-badge" alt="18 CLI Subcommands" /></a>
-  <a href="#verification--testing"><img src="https://img.shields.io/badge/Offline_Tests-22%2F22_Passing-10B981?style=for-the-badge" alt="22 of 22 Offline Tests Passing" /></a>
-</p>
-
-<p>
-  <a href="#quick-start"><strong>Quick Start</strong></a> &middot;
-  <a href="#zero-pip-stdlib-cdp-headless-browser"><strong>Headless CDP</strong></a> &middot;
-  <a href="#using-with-ai-agents--llms"><strong>AI Agents</strong></a> &middot;
-  <a href="#see-it-in-action"><strong>Live Demos</strong></a> &middot;
-  <a href="#how-it-works"><strong>Architecture</strong></a> &middot;
-  <a href="#output-sinks"><strong>Sinks</strong></a> &middot;
-  <a href="#cli-reference"><strong>CLI Reference</strong></a>
-</p>
-
-<br />
-
-
-https://github.com/user-attachments/assets/572b3c9b-f633-4045-9492-0f72fa45d609
-
+  <h1>scraper-forge</h1>
+  <h3>Compile any public website into a zero-token, self-healing Python scraper in one command.</h3>
+  <p><strong>Zero <code>pip install</code>. Zero Playwright. Zero LLM tokens per scheduled run.</strong><br />
+  Pure Python 3 standard library reverse-engineering, built-in stdlib CDP headless browser control, closed-loop schema repair, and four production output sinks.</p>
+  <p>
+    <a href="#why-scraper-forge"><img src="https://img.shields.io/badge/Python_3-Stdlib_Only-10B981?style=for-the-badge&logo=python&logoColor=white" alt="Python 3 Stdlib Only" /></a>
+    <a href="#why-scraper-forge"><img src="https://img.shields.io/badge/Dependencies-0-0F172A?style=for-the-badge" alt="Zero Dependencies" /></a>
+    <a href="#zero-pip-stdlib-cdp-headless-browser"><img src="https://img.shields.io/badge/Headless_Browser-Stdlib_CDP-38BDF8?style=for-the-badge" alt="Stdlib CDP Headless Browser" /></a>
+    <a href="#cli-reference"><img src="https://img.shields.io/badge/CLI-18_Subcommands-F59E0B?style=for-the-badge" alt="18 CLI Subcommands" /></a>
+    <a href="#verification--testing"><img src="https://img.shields.io/badge/Offline_Tests-22%2F22_Passing-10B981?style=for-the-badge" alt="22 of 22 Offline Tests Passing" /></a>
+  </p>
+  <p>
+    <a href="#quick-start"><strong>Quick Start</strong></a> &middot;
+    <a href="#zero-pip-stdlib-cdp-headless-browser"><strong>Headless CDP</strong></a> &middot;
+    <a href="#using-with-ai-agents--llms"><strong>AI Agents</strong></a> &middot;
+    <a href="#see-it-in-action"><strong>Live Demos</strong></a> &middot;
+    <a href="#how-it-works"><strong>Architecture</strong></a> &middot;
+    <a href="#output-sinks"><strong>Sinks</strong></a> &middot;
+    <a href="#cli-reference"><strong>CLI Reference</strong></a>
+  </p>
+  <p>
+    <a href="assets/scraper-forge-intro.mp4">
+      <img src="assets/scraper-forge-intro.gif" alt="scraper-forge 32-second 1080p60 cinema launch film preview" width="860" />
+    </a>
+  </p>
+  <p>
+    <a href="assets/scraper-forge-intro.mp4"><strong>&#9654; Watch the 32s 1080p60 Cinema Launch Film (MP4 with studio voiceover)</strong></a>
+  </p>
+</div>
 
 <br />
-
-<div align="center">
 
 | `0` External Packages | `0` LLM Tokens / Run | `18` CLI Subcommands | `22 / 22` Offline Tests |
 | :---: | :---: | :---: | :---: |
 | AST-verified `sys.stdlib_module_names` | Standalone `extract.py` at runtime | Probe, render, forge, repair, fleet | Zero-network CI + mock CDP suite |
-
-</div>
 
 <br />
 
@@ -168,9 +162,7 @@ You can also attach directly to an already-running browser or remote debugging t
 
 Probe hidden JSON APIs, mine same-origin JS bundles, scaffold `schema.json` + `extract.py`, lint strictly against `sys.stdlib_module_names`, and lock your baseline in a single command.
 
-<div align="center">
-  <img src="assets/demos/one-shot-forge.gif" alt="One-shot forge pipeline demo" width="780" />
-</div>
+<p align="center"><img src="assets/demos/one-shot-forge.gif" alt="One-shot forge pipeline demo" width="780" /></p>
 
 ```bash
 python3 scripts/scraper_engine.py forge https://target.example jobs --limit 10 --delay 1.0
@@ -182,9 +174,7 @@ python3 scripts/scraper_engine.py forge https://target.example jobs --limit 10 -
 
 When an upstream API renames `title` to `jobTitle`, `check` exits with `1` (`DRIFT`). `repair --apply` ranks live key candidates, snapshots `schema.json.bak`, patches `schema.json`, verifies offline + live, and rolls back automatically if anything fails.
 
-<div align="center">
-  <img src="assets/demos/closed-loop-repair.gif" alt="Closed-loop self-healing auto-repair demo" width="780" />
-</div>
+<p align="center"><img src="assets/demos/closed-loop-repair.gif" alt="Closed-loop self-healing auto-repair demo" width="780" /></p>
 
 ```bash
 python3 scripts/scraper_engine.py repair jobs --apply --min-confidence 0.70
@@ -198,9 +188,7 @@ python3 scripts/scraper_engine.py rollback jobs
 
 Execute all registered bundles in parallel with `run-all`, track pass rates and failure streaks via `health`, and trigger `--webhook` alerts on `DRIFT` or `BLOCKED` events.
 
-<div align="center">
-  <img src="assets/demos/fleet-runtime.gif" alt="Fleet run-all and health telemetry demo" width="780" />
-</div>
+<p align="center"><img src="assets/demos/fleet-runtime.gif" alt="Fleet run-all and health telemetry demo" width="780" /></p>
 
 ```bash
 python3 scripts/scraper_engine.py run-all --parallel 4 --resume --use-etag --webhook "$ALERT_WEBHOOK_URL"
@@ -442,6 +430,4 @@ scraper-forge/
 
 <br />
 
-<div align="center">
-  <sub>Open-source by <a href="https://github.com/kentKH245"><strong>@kentKH245</strong></a> &middot; Pure Python 3 Standard Library</sub>
-</div>
+<p align="center"><sub>Open-source by <a href="https://github.com/kentKH245"><strong>@kentKH245</strong></a> &middot; Pure Python 3 Standard Library</sub></p>

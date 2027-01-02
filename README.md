@@ -19,11 +19,14 @@
     <a href="#output-sinks"><strong>Sinks</strong></a> &middot;
     <a href="#cli-reference"><strong>CLI Reference</strong></a>
   </p>
-
-
-https://github.com/user-attachments/assets/d33be143-ee5c-408d-ac36-bc2a4dd1ad67
-
-
+  <p>
+    <a href="assets/scraper-forge-intro.mp4">
+      <img src="assets/scraper-forge-intro.gif" alt="scraper-forge 32-second 1080p60 cinema launch film preview" width="860" />
+    </a>
+  </p>
+  <p>
+    <a href="assets/scraper-forge-intro.mp4"><strong>&#9654; Watch the 32s 1080p60 Cinema Launch Film (MP4 with studio voiceover)</strong></a>
+  </p>
 </div>
 
 <br />
